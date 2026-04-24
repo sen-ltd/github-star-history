@@ -79,3 +79,11 @@ index.html, style.css
 ## License
 
 MIT
+
+<!-- sen-publish:links -->
+## Links
+
+- 🌐 Demo: https://sen.ltd/portfolio/github-star-history/
+- 📝 記事: https://qiita.com/sen-ltd/items/19b80b856a604f650281
+- 📝 dev.to: https://dev.to/sendotltd/githubs-stargazers-api-caps-at-40000-heres-how-star-history-tools-fake-the-rest-42ej
+<!-- /sen-publish:links -->
