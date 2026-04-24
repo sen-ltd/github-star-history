@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>GitHub Star History</title>
+    <meta name="description" content="Plot GitHub repository star growth in your browser. No server, no proxy. Multi-repo overlay, optional PAT, localStorage cache." />
+    <meta name="theme-color" content="#0d1117" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <div class="header-row">
+        <h1 id="title">GitHub Star History</h1>
+        <div class="lang-switch">
+          <select id="lang-select" aria-label="Language"></select>
+        </div>
+      </div>
+      <p id="subtitle"></p>
+    </header>
+
+    <main>
+      <section class="input-section">
+        <div class="field">
+          <label id="repo-label" for="repo-input"></label>
+          <textarea id="repo-input" rows="4" spellcheck="false" autocomplete="off"></textarea>
+        </div>
+
+        <details class="token-details">
+          <summary id="token-label"></summary>
+          <input id="token-input" type="password" spellcheck="false" autocomplete="off" />
+          <p id="token-help" class="hint"></p>
+        </details>
+
+        <div class="actions">
+          <button id="plot-btn" type="button" class="primary"></button>
+          <button id="clear-btn" type="button"></button>
+          <button id="cache-btn" type="button"></button>
+          <button id="export-btn" type="button"></button>
+        </div>
+
+        <p id="status" class="status" data-kind="info"></p>
+      </section>
+
+      <section class="chart-section">
+        <div id="chart" class="chart"></div>
+        <div id="legend" class="legend"></div>
+      </section>
+
+      <footer>
+        <p>
+          Source: <a href="https://github.com/sen-ltd/github-star-history">sen-ltd/github-star-history</a>
+          · Built by <a href="https://sen.ltd/">SEN LLC</a>
+          · No analytics, no tracking, no server.
+        </p>
+      </footer>
+    </main>
+
+    <script type="module" src="src/main.js"></script>
+  </body>
+</html>
